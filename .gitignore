@@ -1,0 +1,40 @@
+# dependencies and build output
+node_modules/
+dist/
+build/
+.vite/
+
+# environment files (keep the placeholder example)
+.env
+.env.*
+!.env.example
+
+# hosting metadata
+.vercel/
+.vercel-*/
+
+# keypairs, wallets and secrets
+secrets/
+keys-local/
+*keypair*.json
+*-wallet.json
+*.secret
+*.key
+id.json
+
+# launch state, logs and backups
+lab/launch/out/
+lab/verify/
+out/
+*.log
+*.bak
+*.bak-*
+*.tgz
+*.tar.gz
+NOTES*.md
+*_DEPLOY.txt
+FUNDING_*.txt
+
+# OS / editor
+.DS_Store
+*.swp

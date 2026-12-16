@@ -1,0 +1,6 @@
+import { useId } from "react";
+export function Mark({ size = 26 }: { size?: number }) {
+  const id = useId().replace(/:/g, "");
+  const html = "<defs><clipPath id=\"Qt\"><rect x=\"112\" y=\"112\" width=\"800\" height=\"800\" rx=\"184\"/></clipPath><clipPath id=\"Qu\"><rect width=\"1024\" height=\"512\"/></clipPath><clipPath id=\"Ql\"><rect y=\"512\" width=\"1024\" height=\"512\"/></clipPath><linearGradient id=\"Qg1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F7F4FD\"/><stop offset=\"1\" stop-color=\"#E4DEF2\"/></linearGradient><linearGradient id=\"Qg2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#8466FA\"/><stop offset=\"1\" stop-color=\"#6F4FEE\"/></linearGradient></defs><g clip-path=\"url(#Qt)\"><rect width=\"1024\" height=\"512\" fill=\"url(#Qg1)\"/><rect y=\"512\" width=\"1024\" height=\"512\" fill=\"url(#Qg2)\"/></g><g clip-path=\"url(#Qu)\"><path d=\"M 330 228 H 724 V 372 H 480 V 800 H 330 Z M 480 556 H 664 V 692 H 480 Z\" fill=\"#7B5CF6\"/></g><g clip-path=\"url(#Ql)\"><path d=\"M 330 228 H 724 V 372 H 480 V 800 H 330 Z M 480 556 H 664 V 692 H 480 Z\" fill=\"#EFEBF8\"/></g>".split("Q").join("f" + id + "_");
+  return <svg viewBox="112 112 800 800" width={size} height={size} aria-hidden="true" className="mark" dangerouslySetInnerHTML={{ __html: html }} />;
+}

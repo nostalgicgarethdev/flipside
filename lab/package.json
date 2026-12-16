@@ -1,0 +1,20 @@
+{
+  "name": "flipside-lab",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Flipside client library, price reader, market launch, keeper and close scripts",
+  "scripts": {
+    "test": "node --import tsx --test test/helpers.test.mts test/price.test.mts"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.4.15",
+    "@solana/web3.js": "^1.99.0",
+    "buffer": "^6.0.3",
+    "bs58": "^6.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}
