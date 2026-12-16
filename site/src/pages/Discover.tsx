@@ -79,7 +79,7 @@ export default function Discover() {
     const have = new Set(merged.map((c) => c.mint));
     return [...extra.filter((c) => !have.has(c.mint) && liveSet.has(c.mint)), ...merged];
   }, [data, extra, liveMk]);
-  const counts = useMemo(() => ({ trending: coins.filter((c) => c.stage === "graduated").length, ready: coins.filter((c) => stageOf(c).key === "ready").length, curve: coins.filter((c) => c.stage === "curve").length, live: new Set([...coins.filter((c) => c.market).map((c) => c.mint), ...liveMk.map((m) => m.mint)]).size }, [liveMk]), [coins]);
+  const counts = useMemo(() => ({ trending: coins.filter((c) => c.stage === "graduated").length, ready: coins.filter((c) => stageOf(c).key === "ready").length, curve: coins.filter((c) => c.stage === "curve").length, live: new Set([...coins.filter((c) => c.market).map((c) => c.mint), ...liveMk.map((m) => m.mint)]).size }), [coins, liveMk]);
   const list = useMemo(() => {
     let l = coins.filter((c) => f === "trending" ? c.stage === "graduated" : f === "ready" ? stageOf(c).key === "ready" : f === "curve" ? c.stage === "curve" : !!c.market);
     if (q.trim()) { const s = q.trim().toLowerCase(); l = l.filter((c) => c.name.toLowerCase().includes(s) || c.symbol.toLowerCase().includes(s) || c.mint === q.trim()); }

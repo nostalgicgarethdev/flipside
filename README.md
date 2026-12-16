@@ -82,8 +82,9 @@ flowchart LR
 | --- | --- | --- | --- | --- |
 | FLIPSIDE-PERP | Flipside | 3x | about $17 | about $70 |
 | DMR-PERP | DeadManRolln | 3x | about $14 | about $57 |
+| CATE-PERP | Catecoin | 3x | about $14 | about $57 |
 
-Both markets are part of the soft launch. Caps are there on purpose while the pools are small, and they rise only as the LP pools grow. Other coins on the site show "opening soon" until they have a market.
+All three markets are part of the soft launch. Caps are there on purpose while the pools are small, and they rise only as the LP pools grow. Other coins on the site show "opening soon" until they have a market.
 
 ## Project layout
 
