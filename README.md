@@ -58,12 +58,15 @@ This repository holds the Flipside web app, its serverless API, the client libra
 
 ```mermaid
 flowchart LR
-  T[Trader wallet] -->|signs trades| S[Flipside site]
-  S -->|open / close long or short| C[Percolator core program]
-  P[Coin's PumpSwap pool] -->|pool price read on-chain| K[Keeper]
+  subgraph Trading
+    T["Trader wallet"] -->|signs trades| S["Flipside site"]
+  end
+  subgraph Price
+    P["Coin's PumpSwap pool"] -->|read on-chain| K["Keeper"]
+  end
+  S -->|open / close long or short| C["Percolator core program"]
   K -->|posts oracle price| C
-  L[LPs and insurance] -->|back the other side| C
-  C -->|USDC margin, PnL and fees| T
+  L["LPs and insurance"] -->|back the other side| C
 ```
 
 - **Percolator core.** Positions, margin, LP pools and insurance live in Percolator, a perps program on Solana written by Anatoly Yakovenko. Flipside uses the immutable mainnet "Lean" deployment. Trades go through the core and its PropAMM matcher.
